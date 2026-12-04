@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef4fb"/>
+      <stop offset="1" stop-color="#d8e2ee"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0584a"/>
+      <stop offset="0.45" stop-color="#c0392b"/>
+      <stop offset="1" stop-color="#78241b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbe7f2"/>
+      <stop offset="0.5" stop-color="#9fb2c4"/>
+      <stop offset="1" stop-color="#5d7186"/>
+    </linearGradient>
+    <radialGradient id="tire" cx="0.35" cy="0.35" r="0.9">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="0.7" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <radialGradient id="rim" cx="0.4" cy="0.4" r="0.9">
+      <stop offset="0" stop-color="#f2f5f7"/>
+      <stop offset="0.75" stop-color="#b8c2cb"/>
+      <stop offset="1" stop-color="#7c8894"/>
+    </radialGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f4c430"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b5e"/>
+      <stop offset="1" stop-color="#a41f14"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="500" fill="url(#bg)"/>
+
+  <!-- ground shadow -->
+  <ellipse cx="478" cy="444" rx="370" ry="16" fill="#1a2633" opacity="0.22"/>
+
+  <!-- body -->
+  <path d="M 115 385
+           C 112 340 112 315 135 305
+           L 210 296
+           C 250 292 262 284 286 250
+           C 300 228 332 218 370 216
+           L 520 214
+           C 560 214 582 224 610 252
+           C 630 271 662 279 700 283
+           L 800 292
+           C 825 295 838 306 840 326
+           L 840 368
+           Q 840 385 820 385
+           L 792 385
+           A 62 62 0 0 0 668 385
+           L 340 385
+           A 62 62 0 0 0 216 385
+           L 140 385
+           Z"
+        fill="url(#body)" stroke="#5e1a12" stroke-width="2.5"/>
+
+  <!-- rocker panel shading -->
+  <path d="M 150 372 L 780 372 L 782 382 L 148 382 Z" fill="#000000" opacity="0.18"/>
+
+  <!-- glass -->
+  <path d="M 322 262
+           C 332 240 354 231 384 229
+           L 510 227
+           C 546 227 564 235 586 258
+           L 590 262
+           Z"
+        fill="url(#glass)" stroke="#3d4f61" stroke-width="2"/>
+  <!-- glass reflection streak -->
+  <path d="M 360 258 L 430 230 L 460 230 L 390 258 Z" fill="#ffffff" opacity="0.35"/>
+  <path d="M 470 258 L 540 228 L 552 229 L 486 258 Z" fill="#ffffff" opacity="0.25"/>
+  <!-- B-pillar -->
+  <line x1="450" y1="228" x2="450" y2="262" stroke="#5e1a12" stroke-width="6"/>
+
+  <!-- door lines -->
+  <path d="M 322 262 C 320 300 318 340 320 380" fill="none" stroke="#7a2018" stroke-width="2.5"/>
+  <path d="M 450 262 C 450 300 450 340 450 380" fill="none" stroke="#7a2018" stroke-width="2.5"/>
+  <path d="M 586 262 C 600 300 610 340 614 380" fill="none" stroke="#7a2018" stroke-width="2.5"/>
+  <!-- door handles -->
+  <rect x="408" y="284" width="30" height="8" rx="4" fill="#7b241c"/>
+  <rect x="502" y="284" width="30" height="8" rx="4" fill="#7b241c"/>
+
+  <!-- side mirror -->
+  <path d="M 596 254 L 622 244 Q 634 241 632 252 L 628 262 Q 608 266 596 254 Z"
+        fill="#8e2a1f" stroke="#5e1a12" stroke-width="2"/>
+
+  <!-- body shine -->
+  <path d="M 200 292 C 340 278 560 274 780 288 L 780 296 C 560 282 340 286 200 300 Z"
+        fill="url(#shine)" opacity="0.5"/>
+
+  <!-- headlight -->
+  <path d="M 798 296 L 837 304 L 837 322 L 796 314 Z" fill="url(#head)" stroke="#8a6d1a" stroke-width="1.5"/>
+  <!-- grille & intake -->
+  <rect x="800" y="338" width="38" height="12" rx="4" fill="#3d454d"/>
+  <circle cx="812" cy="362" r="6" fill="#cdd7de" stroke="#8a949c" stroke-width="1.5"/>
+  <!-- taillight -->
+  <path d="M 116 306 L 152 301 L 152 320 L 116 322 Z" fill="url(#tail)" stroke="#6e130b" stroke-width="1.5"/>
+  <!-- exhaust -->
+  <rect x="106" y="366" width="20" height="9" rx="4" fill="#4a4f55" stroke="#2b2f33" stroke-width="1.5"/>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="278" cy="380" r="58" fill="url(#tire)"/>
+    <circle cx="278" cy="380" r="34" fill="url(#rim)" stroke="#68737d" stroke-width="2"/>
+    <g fill="#8b98a5">
+      <path d="M 278 380 L 272 352 A 34 34 0 0 1 284 352 Z"/>
+      <path d="M 278 380 L 252 366 A 34 34 0 0 1 258 356 Z" transform="rotate(0 278 380)"/>
+    </g>
+    <g stroke="#93a0ad" stroke-width="7" stroke-linecap="round">
+      <line x1="278" y1="380" x2="278" y2="352"/>
+      <line x1="278" y1="380" x2="304" y2="366"/>
+      <line x1="278" y1="380" x2="304" y2="394"/>
+      <line x1="278" y1="380" x2="278" y2="408"/>
+      <line x1="278" y1="380" x2="252" y2="394"/>
+      <line x1="278" y1="380" x2="252" y2="366"/>
+    </g>
+    <circle cx="278" cy="380" r="8" fill="#4d565e" stroke="#333b42" stroke-width="2"/>
+  </g>
+  <g>
+    <circle cx="730" cy="380" r="58" fill="url(#tire)"/>
+    <circle cx="730" cy="380" r="34" fill="url(#rim)" stroke="#68737d" stroke-width="2"/>
+    <g stroke="#93a0ad" stroke-width="7" stroke-linecap="round">
+      <line x1="730" y1="380" x2="730" y2="352"/>
+      <line x1="730" y1="380" x2="756" y2="366"/>
+      <line x1="730" y1="380" x2="756" y2="394"/>
+      <line x1="730" y1="380" x2="730" y2="408"/>
+      <line x1="730" y1="380" x2="704" y2="394"/>
+      <line x1="730" y1="380" x2="704" y2="366"/>
+    </g>
+    <circle cx="730" cy="380" r="8" fill="#4d565e" stroke="#333b42" stroke-width="2"/>
+  </g>
+
+  <!-- wheel arch inner shadow -->
+  <path d="M 216 385 A 62 62 0 0 1 340 385" fill="none" stroke="#3f100b" stroke-width="5"/>
+  <path d="M 668 385 A 62 62 0 0 1 792 385" fill="none" stroke="#3f100b" stroke-width="5"/>
+</svg>
